@@ -1,5 +1,6 @@
 ## Changelog
 
+- [[20260718-staleness-sweep-guard-expansion|2026-07-18 — Staleness sweep + guard 擴網（v2.99.1）＋ pai 治理深度整合]]
 - [[20260718-idd-ask-skill|2026-07-18 — /idd-ask 落地：surfacing family 第 4 員（v2.99.0）]]
 - [[20260718-codex-channel-dependency|2026-07-18 — codex 通道完全依賴化（v2.98.0，跨三 repo）]]
 - [[20260717-nine-issue-drain|2026-07-17 — 9-issue drain：5 cluster PR 全 merge（v2.97.0 + id]]
