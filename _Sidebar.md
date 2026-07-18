@@ -1,5 +1,6 @@
 ## Changelog
 
+- [[20260719-edit-contract-layer|2026-07-19 — /idd-edit SKILL↔helper contract 靜態層（#163，形狀 c）]]
 - [[20260718-staleness-sweep-guard-expansion|2026-07-18 — Staleness sweep + guard 擴網（v2.99.1）＋ pai 治理深度整合]]
 - [[20260718-idd-ask-skill|2026-07-18 — /idd-ask 落地：surfacing family 第 4 員（v2.99.0）]]
 - [[20260718-codex-channel-dependency|2026-07-18 — codex 通道完全依賴化（v2.98.0，跨三 repo）]]
