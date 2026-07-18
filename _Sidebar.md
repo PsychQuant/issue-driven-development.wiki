@@ -1,5 +1,6 @@
 ## Changelog
 
+- [[20260718-codex-channel-dependency|2026-07-18 — codex 通道完全依賴化（v2.98.0，跨三 repo）]]
 - [[20260717-nine-issue-drain|2026-07-17 — 9-issue drain：5 cluster PR 全 merge（v2.97.0 + id]]
 - [[20260713-gh-egress-hardening|2026-07-13 — gh-egress 硬化 cluster + idd-edit batch 語意（v2.96.]]
 - [[20260711-focused-batch-drain|2026-07-11 — Focused batch drain：freshness gate、IDD_CALLER r]]
