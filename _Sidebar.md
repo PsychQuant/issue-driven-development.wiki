@@ -1,3 +1,7 @@
+## 導航
+
+- [[Path-Map|IDD Path Map（36 條 path 導航圖）]]
+
 ## Changelog
 
 - [[20260719-edit-contract-layer|2026-07-19 — /idd-edit SKILL↔helper contract 靜態層（#163，形狀 c）]]
