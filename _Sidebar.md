@@ -4,6 +4,7 @@
 
 ## Changelog
 
+- [[20261102-local-ci-gate|2026-11-02 — 本機 CI 閘門（#465）]]
 - [[20260801-reopen-path-deep-research|2026-08-01 — reopen/resume path（v2.102.1）＋ Deep Research 輕整合]]
 - [[20260727-description-contract-path-map-egress|2026-07-27 — #276 Phase 1 merge + Path Map + egress 資料安全 clu]]
 - [[20260719-edit-contract-layer|2026-07-19 — /idd-edit SKILL↔helper contract 靜態層（#163，形狀 c）]]
